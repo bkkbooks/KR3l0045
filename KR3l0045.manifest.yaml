@@ -1,0 +1,88 @@
+canonical_identifier: bkk:krp/KR3l0045/v1
+canonical_location: https://kanripo.org/bkk/KR3l0045/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 湘山野錄
+  date: '2015-08-24 23:38:24.226352'
+  source:
+    repository: kanripo
+    path: KR3l0045
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3l0045_000.yaml, hash: 'sha256:eb8c3e61b712bed68239d42d13dee0b1e524aac50da93fbad12560f58c5dcb56'}
+  - {seq: 1, filename: KR3l0045_001.yaml, hash: 'sha256:848b86e7ef9bcbd256eaaa3fc87d148f8c103e15657f9f5d274a446a986e3138'}
+  - {seq: 2, filename: KR3l0045_002.yaml, hash: 'sha256:864a12c58f345efca1d360ac4265e2b9bda412d8f2a49235fce0048a7f2bb706'}
+  - {seq: 3, filename: KR3l0045_003.yaml, hash: 'sha256:9c26cd2d8d475e367ee95d89a987ebdfab094ad02a511bba6f26b8994fbbe4ef'}
+  - {seq: 4, filename: KR3l0045_004.yaml, hash: 'sha256:39e01c06d3a19d34992aba2fd093f704e0bcfb8c9214061df6b187eb61b3921f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3l0045_000.markers.yaml, hash: 'sha256:a159f45e51f2a12f8246a90ff671f2ff2456fca26cc17f9da4dafae18fa848b6'}
+  - {seq: 1, role: markers, filename: assets/KR3l0045_001.markers.yaml, hash: 'sha256:fa160507614b7314df4910773c80c4073e7ca890c9c5071f9ff7f6c39585d106'}
+  - {seq: 2, role: markers, filename: assets/KR3l0045_002.markers.yaml, hash: 'sha256:428d93c77a357ccb11b88d917c7ea7dd304f94905b92b3cdf186b5df02f8d473'}
+  - {seq: 3, role: markers, filename: assets/KR3l0045_003.markers.yaml, hash: 'sha256:24946eda347c5807d220fcee223193e95a6b60c34540293b4afacdb66bc6ef91'}
+  - {seq: 4, role: markers, filename: assets/KR3l0045_004.markers.yaml, hash: 'sha256:96293b12a8b7fd9ad5ce0c0ac7767f6ad599703be35e2f4a4dd702b270f89980'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3l0045_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 474
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3l0045_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 8419
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3l0045_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 8077
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3l0045_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 8117
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3l0045_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 8514
+  label: 續湘山野錄
+  type: section
+  level: 1
+hash: sha256:ebc30df4e51d7121604a9a43c856e9e6651520f239aacd0a04a6154c71514931
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
